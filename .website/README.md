@@ -4,6 +4,7 @@ genres:
   - action
   - party
 post: https://eliasku.win/blog/13-game/
+directors_cut: https://iioi.eliasku.win/
 # See github.com/js13kGames/hello-world for supported frontmatter
 ---
 
